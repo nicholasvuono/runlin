@@ -11,5 +11,5 @@ dependencies:
 settings:
   compose: enabled
   android:
-    namespace: com.example.myapplication
-    applicationId: com.example.myapplication
+    namespace: com.nicholasvuono.runlin
+    applicationId: com.nicholasvuono.runlin

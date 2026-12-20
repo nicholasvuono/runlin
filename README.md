@@ -1,20 +1,18 @@
-This is a Kotlin Multiplatform project targeting Android, built with the [Kotlin Toolchain](https://kotlin-toolchain.org/dev/).
+# Runlin
 
-- [/androidApp](./androidApp) contains the Android application.
-- [/shared](./shared) holds the code shared across your applications — Compose UI, business logic, and platform-specific implementations. [src](./shared/src) is for common code; the sibling `src@<platform>` folders (for example `src@android`) hold code compiled only for the platform named in the folder.
+Android app built with [Kotlin Toolchain](https://kotlin-toolchain.org/dev/) and Jetpack Compose.
 
-The `kotlin` (macOS/Linux) and `kotlin.bat` (Windows) scripts in the project root are self-bootstrapping wrappers for the Kotlin Toolchain: they download the pinned toolchain version on first use, so no separate installation is required. Build the whole project with `./kotlin build`.
+## Run
 
-### Running
+```bash
+./kotlin run -m app
+```
 
-Use the run configurations provided by the run widget in your IDE's toolbar. You can also run each module from the command line:
+## Build / Test
 
-- Android app: `./kotlin run -m androidApp`
+```bash
+./kotlin build -m app
+./kotlin test -m app
+```
 
-### Testing
-
-Run the project's tests with `./kotlin test`, or `./kotlin test -m <module>` for a single module.
-
----
-
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html), [Kotlin Toolchain](https://kotlin-toolchain.org/dev/), [Compose Multiplatform](https://kotlinlang.org/compose-multiplatform/).
+All app code lives in `app/src/`.

@@ -1,6 +1,6 @@
 # Build outputs
 /build/
-/androidApp/build/
+/app/build/
 /.kotlin/
 /.gradle/
 
